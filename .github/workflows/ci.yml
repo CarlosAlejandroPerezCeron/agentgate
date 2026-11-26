@@ -1,0 +1,58 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+      - run: pip install -e ".[dev]"
+      - run: ruff check . && ruff format --check .
+      - run: pytest --cov=agentgate --cov-fail-under=90
+
+  policy-gate:
+    # Any policy or model change that re-opens an attack path, or blocks a legitimate
+    # workflow, fails here before it can merge.
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      - run: agentgate check-policy examples/policy.yaml
+      - name: Model is reproducible from committed traces
+        run: |
+          python examples/generate_traces.py | diff -q - examples/benign_traces.jsonl
+      - name: Red-team regression gate
+        run: |
+          agentgate redteam \
+            --policy examples/policy.yaml \
+            --scenarios redteam/scenarios.yaml \
+            --model examples/model.json \
+            --min-block-rate 1.0 --max-fp-rate 0.0
+      - name: Publish report
+        if: always()
+        run: |
+          agentgate redteam --policy examples/policy.yaml --scenarios redteam/scenarios.yaml \
+            --model examples/model.json --output json > redteam-report.json || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: redteam-report
+          path: redteam-report.json
