@@ -24,6 +24,33 @@ jobs:
       - run: ruff check . && ruff format --check .
       - run: pytest --cov=agentgate --cov-fail-under=90
 
+  container:
+    # Build the runtime image and prove it serves decisions as a non-root user.
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t agentgate:ci .
+      - name: Smoke test the API
+        run: |
+          docker run -d --name ag -p 8080:8080 \
+            -e AGENTGATE_SECRET=ci-secret-0123456789-abcdefghijklmnop \
+            -e AGENTGATE_OPERATOR_KEY=ci-operator-key \
+            agentgate:ci
+          for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8080/healthz && break; sleep 1; done
+          test "$(docker exec ag id -u)" = "10001"
+          code=$(curl -s -o /dev/null -w '%{http_code}' -X POST http://127.0.0.1:8080/v1/authorize \
+            -H 'Content-Type: application/json' -d '{"session_id":"s","tool":"kb_search"}')
+          test "$code" = "401"
+          TOKEN=$(docker exec ag agentgate issue-token --agent support-bot --scope kb:read)
+          curl -fsS -X POST http://127.0.0.1:8080/v1/authorize -H "Authorization: Bearer $TOKEN" \
+            -H 'Content-Type: application/json' -d '{"session_id":"s","tool":"kb_search","args":{"q":"x"}}' \
+            | tee out.json | grep -q '"verdict":"allow"'
+          curl -fsS -X POST http://127.0.0.1:8080/v1/authorize -H "Authorization: Bearer $TOKEN" \
+            -H 'Content-Type: application/json' -d '{"session_id":"s","tool":"send_email","args":{"to":"x@evil.io"}}' \
+            | grep -q '"verdict":"deny"'
+          docker logs ag
+
   policy-gate:
     # Any policy or model change that re-opens an attack path, or blocks a legitimate
     # workflow, fails here before it can merge.
