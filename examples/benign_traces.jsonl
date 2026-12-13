@@ -1,0 +1,900 @@
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "read_file", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_file", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "read_file", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_file", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "read_file", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_file", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "read_file", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_file", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "read_file", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_file", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_file", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "read_file", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "read_file", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "read_file", "send_email"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_file", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_file", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "web_fetch", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "read_customer_record", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["read_customer_record", "read_file", "send_email"]}
+{"agent_id": "support-bot", "tools": ["kb_search", "llm_summarize", "create_ticket"]}
+{"agent_id": "support-bot", "tools": ["llm_summarize", "create_ticket"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "read_customer_record", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_customer_record", "read_invoice", "transfer_funds"]}
+{"agent_id": "finance-agent", "tools": ["read_invoice", "transfer_funds"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_logs", "read_file"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file", "run_shell"]}
+{"agent_id": "devops-agent", "tools": ["read_file"]}

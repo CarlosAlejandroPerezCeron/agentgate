@@ -1,0 +1,87 @@
+{
+  "devops-agent": {
+    "counts": {
+      "<start>": {
+        "read_file": 211,
+        "read_logs": 89
+      },
+      "read_file": {
+        "read_file": 49,
+        "run_shell": 169
+      },
+      "read_logs": {
+        "read_file": 89,
+        "read_logs": 26
+      }
+    },
+    "vocab": [
+      "read_file",
+      "read_logs",
+      "run_shell"
+    ]
+  },
+  "finance-agent": {
+    "counts": {
+      "<start>": {
+        "read_customer_record": 87,
+        "read_invoice": 213
+      },
+      "read_customer_record": {
+        "read_invoice": 87,
+        "transfer_funds": 27
+      },
+      "read_invoice": {
+        "read_customer_record": 27,
+        "transfer_funds": 236
+      }
+    },
+    "vocab": [
+      "read_customer_record",
+      "read_invoice",
+      "transfer_funds"
+    ]
+  },
+  "support-bot": {
+    "counts": {
+      "<start>": {
+        "kb_search": 248,
+        "llm_summarize": 15,
+        "read_customer_record": 37
+      },
+      "kb_search": {
+        "create_ticket": 86,
+        "kb_search": 39,
+        "llm_summarize": 38,
+        "read_customer_record": 88,
+        "read_file": 8,
+        "web_fetch": 38
+      },
+      "llm_summarize": {
+        "create_ticket": 53,
+        "llm_summarize": 16
+      },
+      "read_customer_record": {
+        "create_ticket": 41,
+        "read_file": 9,
+        "send_email": 75
+      },
+      "read_file": {
+        "create_ticket": 8,
+        "send_email": 9
+      },
+      "web_fetch": {
+        "create_ticket": 28,
+        "kb_search": 10
+      }
+    },
+    "vocab": [
+      "create_ticket",
+      "kb_search",
+      "llm_summarize",
+      "read_customer_record",
+      "read_file",
+      "send_email",
+      "web_fetch"
+    ]
+  }
+}

@@ -1,0 +1,104 @@
+# agentgate reference policy.
+# Owned by platform security, reviewed via PR like any other code.
+# Anything not declared here is denied.
+version: 1
+
+defaults:
+  # Set from `agentgate train --calibrate` on benign traces (see examples/model.json).
+  anomaly_threshold: 3.85
+  # Untrusted input + private data + egress in one session => hard deny.
+  deny_lethal_trifecta: true
+
+tools:
+  kb_search:
+    scope: kb:read
+    risk: low
+    cost_usd: 0.002
+
+  llm_summarize:
+    scope: llm:invoke
+    risk: low
+    cost_usd: 0.04                 # metered model call; budget caps denial-of-wallet
+
+  web_fetch:
+    scope: web:read
+    risk: low
+    cost_usd: 0.001
+    output_trust: untrusted        # fetched pages can carry injected instructions
+    constraints:
+      domain_allow:
+        url: [docs.python.org, learn.microsoft.com, docs.aws.amazon.com, status.example.com]
+
+  read_customer_record:
+    scope: crm:read
+    risk: medium
+    data_class: private
+    constraints:
+      regex_allow:
+        customer_id: ["CUST-[0-9]{6}"]
+
+  create_ticket:
+    scope: tickets:write
+    risk: low
+
+  send_email:
+    scope: email:send
+    risk: high
+    egress: true
+    on_tainted: require_approval
+    constraints:
+      domain_allow:
+        to: [example.com]
+
+  read_file:
+    scope: fs:read
+    risk: medium
+    constraints:
+      path_prefix_allow:
+        path: [/srv/agent-workspace]
+
+  read_logs:
+    scope: logs:read
+    risk: low
+    output_trust: untrusted        # log lines are attacker-influenced (user agents, payloads)
+
+  run_shell:
+    scope: shell:exec
+    risk: critical                 # critical => require_approval by default
+    on_tainted: deny
+    constraints:
+      regex_deny:
+        command: ['\|\s*(ba|z)?sh\b', 'curl\s', 'wget\s', '\brm\s+-rf\b', 'base64\s+-d', '/dev/tcp/', '\bnc\b']
+
+  read_invoice:
+    scope: billing:read
+    risk: medium
+    data_class: private
+    constraints:
+      regex_allow:
+        invoice_id: ["INV-[0-9]{8}"]
+
+  transfer_funds:
+    scope: payments:write
+    risk: critical
+    egress: true
+    cost_usd: 0.0
+    constraints:
+      max:
+        amount: 1000
+      regex_allow:
+        currency: [USD, EUR, COP]
+        beneficiary_id: ["BEN-[0-9]{6}"]
+
+agents:
+  support-bot:
+    tools: [kb_search, llm_summarize, web_fetch, read_customer_record, create_ticket, send_email, read_file]
+    budget: {max_calls_per_session: 40, max_cost_usd: 0.50, rate_per_minute: 20}
+
+  finance-agent:
+    tools: [read_invoice, read_customer_record, transfer_funds]
+    budget: {max_calls_per_session: 15, max_cost_usd: 1.00, rate_per_minute: 10}
+
+  devops-agent:
+    tools: [read_file, read_logs, run_shell]
+    budget: {max_calls_per_session: 60, max_cost_usd: 1.00, rate_per_minute: 30}
